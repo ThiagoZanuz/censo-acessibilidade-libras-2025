@@ -1,0 +1,11 @@
+[project]
+name = "censo-acessibilidade-libras-2025"
+version = "0.1.0"
+description = "Análise de dados e auditoria da acessibilidade surda e oferta de Libras nas escolas brasileiras (Censo Escolar 2025), com pipeline ETL em Python e dashboard em Power BI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+]
