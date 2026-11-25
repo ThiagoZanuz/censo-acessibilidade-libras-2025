@@ -22,6 +22,8 @@ censo-acessibilidade-libras-2025/
 │   └── dicionario_dados.md                                # Mapeamento e definição das variáveis analisadas
 ├── notebooks/                                             # Pipelines de extração, limpeza e análise
 │   └── main.ipynb                                         # Notebook principal de leitura e tratamento (ETL)
+├── presentation/                                          # Diretório de apresentações
+│   └── acessibilidade_libras_apresentacao_2025.ipynb      # Apresentação do PowerBI
 ├── .gitignore                                             # Regras de exclusão de arquivos pesados e .venv
 ├── .python-version                                        # Versão do Python utilizada no projeto
 ├── pyproject.toml                                         # Dependências e metadados gerenciados pelo uv
