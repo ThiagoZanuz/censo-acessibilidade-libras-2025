@@ -17,6 +17,7 @@ censo-acessibilidade-libras-2025/
 ├── data/                                                  # Dados do INEP (ignorados pelo .gitignore)
 │   ├── microdados_censo_escolar_2025_v2/                  # Microdados brutos do Censo Escolar 2025
 │   └── Sinopse_Estatistica_da_Educacao_Basica_2025_V2/    # Planilha da Sinopse Estatística 2025
+│   └── processed/                                         # Diretório das tabelas processadas
 ├── docs/                                                  # Documentação técnica do projeto
 │   └── dicionario_dados.md                                # Mapeamento e definição das variáveis analisadas
 ├── notebooks/                                             # Pipelines de extração, limpeza e análise
